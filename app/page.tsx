@@ -10,7 +10,7 @@ export default function AboutPage() {
       <p className="mb-4 text-gray-300 leading-relaxed">
         The <strong>AIPHAISTOS</strong> project is a cutting-edge multimodal QA system built to extract
         precise answers from architectural blueprints, industrial manuals, and multi-format technical documents.
-        Our production system is capable of processing over <strong>50,000+</strong> documents with
+        Our production system is built to handle large document collections with
         high-speed hybrid retrieval and deep reasoning.
       </p>
 
